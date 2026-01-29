@@ -1,4 +1,4 @@
-# Lumin Estate - Real Estate Website
+# Lumina Estate - Real Estate Website
 
 This is the code for Lumina Estate website, a Real Estate Agency made with ReactJS and Shadcn UI. It uses Google Gemini for smart natural language filtering.
 
@@ -33,7 +33,7 @@ Users should be able to:
 
 ### Screenshot
 
-![Lumina Estate Website](/public/images/screenshots/lumina-estate-img-desktop.png)
+![Lumina Estate Website](/public/images/screenshots/lumina-estate-img-desktop.jpeg)
 
 ### Links
 
